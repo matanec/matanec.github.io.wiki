@@ -37,5 +37,5 @@ https://github.com/scopetech/Blackjack-Public/blob/master/UAT%20%20Process.md#wo
 
 # Wiki 
 
-If you want it to happen write it down
+If you want it to happen, write it down
  
