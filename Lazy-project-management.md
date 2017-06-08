@@ -35,7 +35,13 @@ https://github.com/scopetech/Blackjack-Public/blob/master/UAT%20%20Process.md#wo
 
 # waffle.io
 
+Kanban board for GitHub.com
+
 # Wiki 
 
 If you want it to happen, write it down
  
+# Conclusions
+
+1. Kanban is natural for developers
+1. GitHub.com is enough for project management
