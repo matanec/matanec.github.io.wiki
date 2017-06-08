@@ -12,6 +12,8 @@ Developers only team
 
 # Deploy it!
 
+Kanban board for communication with a client
+
 
 
  
