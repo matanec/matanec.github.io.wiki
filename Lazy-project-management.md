@@ -12,7 +12,22 @@ Developers only team
 
 # Deploy it!
 
-Kanban board for communication with a client
+# Per-Issue conversation
+
+Initial States: Open vs Closed
+
+Initial properties: Bug vs Feature
+
+More States and Properties
+
+1. verified, 
+1. waiting, 
+1. low-context,
+1. rejected 
+1. duplicate 
+1. question
+
+https://github.com/scopetech/Blackjack-Public/blob/master/UAT%20%20Process.md#work-in-uat-trello-board
 
 # Scrum VS Kanban
 
@@ -20,4 +35,7 @@ Kanban board for communication with a client
 
 # waffle.io
 
+# Wiki 
+
+If you want it to happen write it down
  
