@@ -1,5 +1,8 @@
 # Me and Our Project
 # Lost 
+
+Developers only team
+
 # Concern: Role separation 
 
 1. Analyst
