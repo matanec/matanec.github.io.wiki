@@ -35,7 +35,7 @@ https://github.com/scopetech/Blackjack-Public/blob/master/UAT%20%20Process.md#wo
 
 # Estimations
 
-(9 = 1+3+5) ** !=  ** (9 = 3*(~3))
+(9 = 1+3+5) NOT EQUAL (9 = 3*(~3))
 
 
 # waffle.io
