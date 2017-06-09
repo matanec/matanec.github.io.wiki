@@ -33,6 +33,11 @@ https://github.com/scopetech/Blackjack-Public/blob/master/UAT%20%20Process.md#wo
 
 ![661cbdf7af556a86d4bfd421cc6d7371](https://user-images.githubusercontent.com/3167692/26948325-9adde4e2-4c9e-11e7-9160-eb05e27a859c.jpg)
 
+# Estimations
+
+(9 = 1+3+5) != (9 = 3*(~3))
+
+
 # waffle.io
 
 Kanban board for GitHub.com
